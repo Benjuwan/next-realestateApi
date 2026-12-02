@@ -4,21 +4,20 @@
 - 公開サイト：[https://next-realestate-api.vercel.app/](https://next-realestate-api.vercel.app/)
 
 ## 技術構成
-- @eslint/eslintrc@3.3.7
-- @eslint/js@9.39.5
-- @types/node@26.6.6
+- @eslint-react/eslint-plugin@5.30.7
+- @eslint/js@10.0.1
+- @next/eslint-plugin-next@16.4.6
+- @types/node@26.6.11
 - @types/react-dom@19.3.0
-- @types/react@19.3.0
-- @typescript-eslint/eslint-plugin@8.72.1
-- @typescript-eslint/parser@8.72.1
-- eslint-config-next@16.4.3
+- @types/react@19.3.3
 - eslint-plugin-react-hooks@7.1.1
-- eslint-plugin-react@7.37.5
-- eslint@9.39.5
-- next@16.4.3
+- eslint@10.16.0
+- globals@17.15.0
+- next@16.4.6
 - react-dom@19.3.1
 - react@19.3.1
-- recharts@3.10.1
+- recharts@3.11.3
+- typescript-eslint@8.74.0
 - typescript@6.0.3
 
 > [!NOTE]
